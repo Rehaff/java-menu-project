@@ -5,7 +5,7 @@ features:
 - display names
 - search
 - exit
-used:
+# used:
 - java
 - ArrayList
 - loops
